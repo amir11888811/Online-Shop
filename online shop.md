@@ -46,13 +46,16 @@ Properties:
 |```date```|str|Date of the shopping cart creation|
 ## Customer
 Represents a customer of the shop.\
-name(str)–Customer name\
-username(str)–Customer username\
-phone_number(int)–Phone number\
-E_mail_address(str)–Email address\
-favorite_list(list[Product])–List of favorite products\
-cart(ShoppingCart)–Current shopping cart\
-history(list[ShoppingCart])–Purchase history
+Properties:
+|Name|Type|Descriptions|
+|----|----|------------|
+|name|str|Customer name|
+|username|str|Customer username|
+|phone_number|int|Phone number|
+|E_mail_address|str|Phone number|
+|favorite_list|list[Product]|List of favorite products
+|cart|ShoppingCart|Current shopping cart|
+|history|list[ShoppingCart]|Purchase history|
 ## Seller
 Represents a seller in the shop.\
 name(str)–Seller name\
