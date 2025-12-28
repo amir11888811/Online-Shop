@@ -53,16 +53,19 @@ Properties:
 |username|str|Customer username|
 |phone_number|int|Phone number|
 |E_mail_address|str|Phone number|
-|favorite_list|list[Product]|List of favorite products
+|favorite_list|list[Product]|List of favorite products|
 |cart|ShoppingCart|Current shopping cart|
 |history|list[ShoppingCart]|Purchase history|
 ## Seller
 Represents a seller in the shop.\
-name(str)–Seller name\
-username(str)–Seller username\
-phone_number(int)–Phone number\
-E_mail_address(str)–Email address\
-items(list[Item])–List of items sold by the seller
+Properties:
+|Name|Type|Descriptions|
+|----|----|------------|
+|name|str|Seller name|
+|username|str|Seller username|
+|phone_number|int|Phone number|
+|E_mail_address|str|Email address|
+|items|list[Item]|List of items sold by the seller|
 ## Shop
 Represents the main shop system.
 customers(list[Customer])–registered customers\
