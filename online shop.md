@@ -49,25 +49,28 @@ Represents a customer of the shop.\
 Properties:
 |Name|Type|Descriptions|
 |----|----|------------|
-|name|str|Customer name|
-|username|str|Customer username|
-|phone_number|int|Phone number|
-|E_mail_address|str|Phone number|
-|favorite_list|list[Product]|List of favorite products|
-|cart|ShoppingCart|Current shopping cart|
+|```name```|str|Customer name|
+|```username```|str|Customer username|
+|```phone_number```|int|Phone number|
+|```E_mail_address```|str|Phone number|
+|```favorite_list```|list[Product]|List of favorite products|
+|```cart```|ShoppingCart|Current shopping cart|
 |history|list[ShoppingCart]|Purchase history|
 ## Seller
 Represents a seller in the shop.\
 Properties:
 |Name|Type|Descriptions|
 |----|----|------------|
-|name|str|Seller name|
-|username|str|Seller username|
-|phone_number|int|Phone number|
-|E_mail_address|str|Email address|
-|items|list[Item]|List of items sold by the seller|
+|```name```|str|Seller name|
+|```username```|str|Seller username|
+|```phone_number```|int|Phone number|
+|```E_mail_address```|str|Email address|
+|```items```|list[Item]|List of items sold by the seller|
 ## Shop
 Represents the main shop system.
-customers(list[Customer])–registered customers\
-sellers(list[Seller])–registered sellers\
-products(list[Product])–available products
+Properties:
+|Name|Type|Descriptions|
+|----|----|------------|
+|customers|list[Customer]|registered customers|
+|sellers|list[Seller]|registered sellers|
+|products|list[Product]|available products|
