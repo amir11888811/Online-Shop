@@ -71,6 +71,6 @@ Represents the main shop system.\
 Properties:
 |Name|Type|Descriptions|
 |----|----|------------|
-|customers|list[Customer]|registered customers|
-|sellers|list[Seller]|registered sellers|
-|products|list[Product]|available products|
+|```customers```|list[Customer]|registered customers|
+|```sellers```|list[Seller]|registered sellers|
+|```products```|list[Product]|available products|
