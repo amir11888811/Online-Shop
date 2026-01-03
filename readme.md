@@ -18,6 +18,12 @@ Properties:
 |```name```|str|Name of the product|
 |```descriptions```|str|Description of the product|
 |```product_ID```|int|Unique identifier of the product|
+
+method:
+|name|descriptions|
+|----|------------|
+|```__init__```|Initializes product information|
+|```_str__```|Returns product information as string|
 ## Item
 Represents a sellable item with quantity and price.\
 Properties:
@@ -35,6 +41,7 @@ Properties:
 |```count```|int|Inherited from Item|
 |```price```|float|Inherited from Item|
 |```seller```|Seller|Seller of the product|
+
 - Notes:
 This class demonstrates inheritance from the Item class.
 ## ShoppingCart
