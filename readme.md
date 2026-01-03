@@ -53,8 +53,8 @@ This class demonstrates inheritance from the Item class.
 method:
 |name|descriptions|
 |----|------------|
-|```init```|Initializes cart item|
-|```str```|Returns cart item information|
+|```__init__```|Initializes cart item|
+|```__str__```|Returns cart item information|
 ## ShoppingCart
 Represents a shopping cart containing multiple items.\
 Properties:
@@ -62,6 +62,12 @@ Properties:
 |----|----|------------|
 |```items```|list[ItemCart]|List of items in the cart|
 |```date```|str|Date of the shopping cart creation|
+
+method:
+|name|descriptions|
+|----|------------|
+|```__init__```|Initializes shopping cart|
+|```__str__```|Returns cart information|
 ## Customer
 Represents a customer of the shop.\
 Properties:
