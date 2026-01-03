@@ -96,6 +96,12 @@ Properties:
 |```phone_number```|int|Phone number|
 |```E_mail_address```|str|Email address|
 |```items```|list[Item]|List of items sold by the seller|
+
+Method:
+|name|descriptions|
+|----|------------|
+|```__init__```|Initializes seller information|
+|```__str__```|Returns seller information as string|
 ## Shop
 Represents the main shop system.\
 Properties:
