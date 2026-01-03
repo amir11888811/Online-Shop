@@ -32,6 +32,12 @@ Properties:
 |```products```|Product|Reference to a Product|
 |```count```|int|Quantity of the product|
 |```price```|float|Price per unit|
+
+method:
+|name|descriptions|
+|----|------------|
+|```__init__```|Initializes item data|
+|```__str__```|Returns item details as string|
 ## ItemCart(inherits from Item)
 Represents an item inside a shopping cart,linked to a seller.\
 Properties:
