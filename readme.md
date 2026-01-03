@@ -110,3 +110,9 @@ Properties:
 |```customers```|list[Customer]|registered customers|
 |```sellers```|list[Seller]|registered sellers|
 |```products```|list[Product]|available products|
+
+method:
+|name|descriptions|
+|----|------------|
+|```__init__```|Initializes shop system|
+|```__str__```|Returns shop information|
