@@ -111,7 +111,7 @@ Properties:
 |```sellers```|list[Seller]|registered sellers|
 |```products```|list[Product]|available products|
 
-method:
+Method:
 |name|descriptions|
 |----|------------|
 |```__init__```|Initializes shop system|
