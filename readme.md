@@ -19,7 +19,7 @@ Properties:
 |```descriptions```|str|Description of the product|
 |```product_ID```|int|Unique identifier of the product|
 
-method:
+Method:
 |name|descriptions|
 |----|------------|
 |```__init__```|Initializes product information|
@@ -33,7 +33,7 @@ Properties:
 |```count```|int|Quantity of the product|
 |```price```|float|Price per unit|
 
-method:
+Method:
 |name|descriptions|
 |----|------------|
 |```__init__```|Initializes item data|
@@ -50,7 +50,7 @@ Properties:
 - Notes:
 This class demonstrates inheritance from the Item class.
 
-method:
+Method:
 |name|descriptions|
 |----|------------|
 |```__init__```|Initializes cart item|
@@ -63,7 +63,7 @@ Properties:
 |```items```|list[ItemCart]|List of items in the cart|
 |```date```|str|Date of the shopping cart creation|
 
-method:
+Method:
 |name|descriptions|
 |----|------------|
 |```__init__```|Initializes shopping cart|
@@ -80,6 +80,12 @@ Properties:
 |```favorite_list```|list[Product]|List of favorite products|
 |```cart```|ShoppingCart|Current shopping cart|
 |history|list[ShoppingCart]|Purchase history|
+
+Method:
+|name|descriptions|
+|----|------------|
+|```__init__```|Initializes customer information|
+|```__str__```|Returns customer information|
 ## Seller
 Represents a seller in the shop.\
 Properties:
