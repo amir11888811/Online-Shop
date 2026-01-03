@@ -47,9 +47,14 @@ Properties:
 |```count```|int|Inherited from Item|
 |```price```|float|Inherited from Item|
 |```seller```|Seller|Seller of the product|
-
 - Notes:
 This class demonstrates inheritance from the Item class.
+
+method:
+|name|descriptions|
+|----|------------|
+|```init```|Initializes cart item|
+|```str```|Returns cart item information|
 ## ShoppingCart
 Represents a shopping cart containing multiple items.\
 Properties:
